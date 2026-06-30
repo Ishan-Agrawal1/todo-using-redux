@@ -30,7 +30,6 @@ export default function Todo() {
                             {todo.task}
                         </span>
                         &nbsp; &nbsp; &nbsp;
-
                         <button onClick={() => handleDelete(todo.id)} style={{ padding: '0.5rem 1rem' }}>Delete</button>
                         &nbsp;
                         <button onClick={() => handleDone(todo.id)} style={{ padding: '0.5rem 1rem' }}>Mark as Done</button>
